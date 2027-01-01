@@ -5,21 +5,21 @@
 class Devsafe < Formula
   desc "Encrypted git backup and AI secret protection for developers"
   homepage "https://devsafe.com"
-  version "1.3.0"
+  version "1.4.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getdevsafe/devsafe/releases/download/v1.3.0/devsafe-darwin-amd64.tar.gz"
-      sha256 "cef4385374268bc6e60ff8434aedd31dc10b884da2ffb21828d6b55f8e8e0855"
+      url "https://github.com/getdevsafe/devsafe/releases/download/v1.4.0/devsafe-darwin-amd64.tar.gz"
+      sha256 "e8e2fbe288bfe30f410581072271d0b54c37f77e02ecd924c15330dce4bf66f2"
 
       define_method(:install) do
         bin.install "devsafe"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getdevsafe/devsafe/releases/download/v1.3.0/devsafe-darwin-arm64.tar.gz"
-      sha256 "f13a38c3bcc560538d9a4f0382bef6c26b73e251f1e423559e6d09ff0b58ff81"
+      url "https://github.com/getdevsafe/devsafe/releases/download/v1.4.0/devsafe-darwin-arm64.tar.gz"
+      sha256 "be9ba19417bbdf8fc98c23418385e574efa5b0fc7b3a3aedf58ec26a401748ec"
 
       define_method(:install) do
         bin.install "devsafe"
@@ -29,15 +29,15 @@ class Devsafe < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getdevsafe/devsafe/releases/download/v1.3.0/devsafe-linux-amd64.tar.gz"
-      sha256 "f5ce6d6e3305c1d115bcd14d3fa6e253721715705abb6e2edc050e82d20505a2"
+      url "https://github.com/getdevsafe/devsafe/releases/download/v1.4.0/devsafe-linux-amd64.tar.gz"
+      sha256 "204e470954f791b14e6416e82133deacf6dbc1c918ef30be95f13a4f8b6e5c4e"
       define_method(:install) do
         bin.install "devsafe"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getdevsafe/devsafe/releases/download/v1.3.0/devsafe-linux-arm64.tar.gz"
-      sha256 "37b86bfd65eaf3c8fd7b6f99acd0b5a5a4ea1d9bd046785eb398f08fdd8533e9"
+      url "https://github.com/getdevsafe/devsafe/releases/download/v1.4.0/devsafe-linux-arm64.tar.gz"
+      sha256 "fa53dde45374eb35f30192f0fa5e3b96681f3d6d7535f762c90b2fd46a4e5041"
       define_method(:install) do
         bin.install "devsafe"
       end
